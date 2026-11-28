@@ -1,7 +1,103 @@
 {
-  "updated_at_utc": "2026-11-28T16:11:12+00:00",
-  "total_posts": 19,
+  "updated_at_utc": "2026-11-28T22:24:32+00:00",
+  "total_posts": 21,
   "posts": [
+    {
+      "episode_slug": "the-practicality-of-high-theory-decoding-costly--222431",
+      "topic": "The Practicality of High Theory: Decoding Costly Architecture Blunders",
+      "languages": [
+        "tr",
+        "en",
+        "es"
+      ],
+      "mascots_featured": [
+        "atlas",
+        "lara",
+        "kaan"
+      ],
+      "mascot_promo_1920x1080": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/the-practicality-of-high-theory-decoding-costly--222431/mascot_promo_1920x1080.png",
+      "itch_mascot_promo_630x500": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/the-practicality-of-high-theory-decoding-costly--222431/itch_mascot_promo_630x500.png",
+      "integrated_products": {
+        "elite_decision_architecture_playbook": {
+          "gumroad_url": "https://tepebasili.gumroad.com/l/elite-decision-playbook?offer_code=MIND40",
+          "itch_url": "https://mttgames.itch.io/elite-decision-playbook"
+        },
+        "neon_puzzle_engine_starter_asset_pack": {
+          "gumroad_url": "https://tepebasili.gumroad.com/l/neon-puzzle-starter-pack?offer_code=MIND40",
+          "itch_url": "https://mttgames.itch.io/neon-puzzle-engine-starter-pack"
+        }
+      },
+      "articles": {
+        "tr": {
+          "markdown_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/the-practicality-of-high-theory-decoding-costly--222431/article_tr.md",
+          "html_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/the-practicality-of-high-theory-decoding-costly--222431/article_tr.html",
+          "title": "The Practicality of High Theory: Decoding Costly Architecture Blunders — Atlas, Lara ve Kaan ile Mimari Derinlik Analizi"
+        },
+        "en": {
+          "markdown_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/the-practicality-of-high-theory-decoding-costly--222431/article_en.md",
+          "html_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/the-practicality-of-high-theory-decoding-costly--222431/article_en.html",
+          "title": "The Practicality of High Theory: Decoding Costly Architecture Blunders — Deep Systems Breakdown with Atlas, Lara & Kaan"
+        },
+        "es": {
+          "markdown_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/the-practicality-of-high-theory-decoding-costly--222431/article_es.md",
+          "html_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/the-practicality-of-high-theory-decoding-costly--222431/article_es.html",
+          "title": "The Practicality of High Theory: Decoding Costly Architecture Blunders — Análisis de Arquitectura con Atlas, Lara y Kaan"
+        }
+      },
+      "queued_for_stores": [
+        "systemic-mind-store",
+        "mttgames.itch.io"
+      ],
+      "created_at_utc": "2026-11-28T22:24:32+00:00"
+    },
+    {
+      "episode_slug": "deterministic-latency-the-unseen-cost-of-global--191338",
+      "topic": "Deterministic Latency: The Unseen Cost of Global Synchronization",
+      "languages": [
+        "tr",
+        "en",
+        "es"
+      ],
+      "mascots_featured": [
+        "atlas",
+        "lara",
+        "kaan"
+      ],
+      "mascot_promo_1920x1080": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/deterministic-latency-the-unseen-cost-of-global--191338/mascot_promo_1920x1080.png",
+      "itch_mascot_promo_630x500": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/deterministic-latency-the-unseen-cost-of-global--191338/itch_mascot_promo_630x500.png",
+      "integrated_products": {
+        "elite_decision_architecture_playbook": {
+          "gumroad_url": "https://tepebasili.gumroad.com/l/elite-decision-playbook?offer_code=MIND40",
+          "itch_url": "https://mttgames.itch.io/elite-decision-playbook"
+        },
+        "neon_puzzle_engine_starter_asset_pack": {
+          "gumroad_url": "https://tepebasili.gumroad.com/l/neon-puzzle-starter-pack?offer_code=MIND40",
+          "itch_url": "https://mttgames.itch.io/neon-puzzle-engine-starter-pack"
+        }
+      },
+      "articles": {
+        "tr": {
+          "markdown_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/deterministic-latency-the-unseen-cost-of-global--191338/article_tr.md",
+          "html_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/deterministic-latency-the-unseen-cost-of-global--191338/article_tr.html",
+          "title": "Deterministic Latency: The Unseen Cost of Global Synchronization — Atlas, Lara ve Kaan ile Mimari Derinlik Analizi"
+        },
+        "en": {
+          "markdown_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/deterministic-latency-the-unseen-cost-of-global--191338/article_en.md",
+          "html_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/deterministic-latency-the-unseen-cost-of-global--191338/article_en.html",
+          "title": "Deterministic Latency: The Unseen Cost of Global Synchronization — Deep Systems Breakdown with Atlas, Lara & Kaan"
+        },
+        "es": {
+          "markdown_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/deterministic-latency-the-unseen-cost-of-global--191338/article_es.md",
+          "html_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/deterministic-latency-the-unseen-cost-of-global--191338/article_es.html",
+          "title": "Deterministic Latency: The Unseen Cost of Global Synchronization — Análisis de Arquitectura con Atlas, Lara y Kaan"
+        }
+      },
+      "queued_for_stores": [
+        "systemic-mind-store",
+        "mttgames.itch.io"
+      ],
+      "created_at_utc": "2026-11-28T19:13:38+00:00"
+    },
     {
       "episode_slug": "sub-millisecond-ring-buffers-deterministic-fault-161112",
       "topic": "Sub-Millisecond Ring Buffers & Deterministic Fault-Tolerant Kernels",
