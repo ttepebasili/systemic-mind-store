@@ -1,10 +1,10 @@
 {
-  "updated_at_utc": "2026-11-30T18:14:26+00:00",
-  "total_posts": 25,
+  "updated_at_utc": "2026-11-30T20:06:33+00:00",
+  "total_posts": 12,
   "posts": [
     {
-      "episode_slug": "quantitative-decision-architecture-applying-frac-181425",
-      "topic": "Quantitative Decision Architecture: Applying Fractional Kelly Sizing to neural Infrastructure Spend",
+      "episode_slug": "i-k-h-z-n-kavanozda-durduran-deney-kuantum-optik-200633",
+      "topic": "Işık Hızını Kavanozda Durduran Deney: Kuantum Optik ve Süperiletken Fiziğinin Gizli Sını",
       "languages": [
         "tr",
         "en",
@@ -15,664 +15,42 @@
         "lara",
         "kaan"
       ],
-      "mascot_promo_1920x1080": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/quantitative-decision-architecture-applying-frac-181425/mascot_promo_1920x1080.png",
-      "itch_mascot_promo_630x500": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/quantitative-decision-architecture-applying-frac-181425/itch_mascot_promo_630x500.png",
+      "mascot_promo_1920x1080": "C:\\Users\\tahir\\.gemini\\antigravity\\scratch\\gelir_otomasyonu\\storefront\\blog\\i-k-h-z-n-kavanozda-durduran-deney-kuantum-optik-200633\\mascot_promo_1920x1080.png",
+      "itch_mascot_promo_630x500": "C:\\Users\\tahir\\.gemini\\antigravity\\scratch\\gelir_otomasyonu\\storefront\\blog\\i-k-h-z-n-kavanozda-durduran-deney-kuantum-optik-200633\\itch_mascot_promo_630x500.png",
       "integrated_products": {
         "elite_decision_architecture_playbook": {
-          "gumroad_url": "https://tepebasili.gumroad.com/l/elite-decision-playbook?offer_code=MIND40",
-          "itch_url": "https://mttgames.itch.io/elite-decision-playbook"
+          "gumroad_url": "https://tepebasili.gumroad.com/l/elite-decision-playbook?offer_code=MIND40"
         },
         "neon_puzzle_engine_starter_asset_pack": {
-          "gumroad_url": "https://tepebasili.gumroad.com/l/neon-puzzle-starter-pack?offer_code=MIND40",
-          "itch_url": "https://mttgames.itch.io/neon-puzzle-engine-starter-pack"
+          "gumroad_url": "https://tepebasili.gumroad.com/l/neon-puzzle-starter-pack?offer_code=MIND40"
+        },
+        "lightpath_google_play": {
+          "play_store_url": "https://play.google.com/store/apps/details?id=com.mttgames.lightpath"
         }
       },
       "articles": {
         "tr": {
-          "markdown_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/quantitative-decision-architecture-applying-frac-181425/article_tr.md",
-          "html_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/quantitative-decision-architecture-applying-frac-181425/article_tr.html",
-          "title": "Quantitative Decision Architecture: Applying Fractional Kelly Sizing to neural Infrastructure Spend — Atlas, Lara ve Kaan ile Mimari Derinlik Analizi"
+          "markdown_path": "C:\\Users\\tahir\\.gemini\\antigravity\\scratch\\gelir_otomasyonu\\storefront\\blog\\i-k-h-z-n-kavanozda-durduran-deney-kuantum-optik-200633\\article_tr.md",
+          "html_path": "C:\\Users\\tahir\\.gemini\\antigravity\\scratch\\gelir_otomasyonu\\storefront\\blog\\i-k-h-z-n-kavanozda-durduran-deney-kuantum-optik-200633\\article_tr.html",
+          "title": "Işık Hızını Kavanozda Durduran Deney: Kuantum Optik ve Süperiletken Fiziğinin Gizli Sını — Atlas, Lara ve Kaan ile Mimari Derinlik Analizi"
         },
         "en": {
-          "markdown_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/quantitative-decision-architecture-applying-frac-181425/article_en.md",
-          "html_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/quantitative-decision-architecture-applying-frac-181425/article_en.html",
-          "title": "Quantitative Decision Architecture: Applying Fractional Kelly Sizing to neural Infrastructure Spend — Deep Systems Breakdown with Atlas, Lara & Kaan"
+          "markdown_path": "C:\\Users\\tahir\\.gemini\\antigravity\\scratch\\gelir_otomasyonu\\storefront\\blog\\i-k-h-z-n-kavanozda-durduran-deney-kuantum-optik-200633\\article_en.md",
+          "html_path": "C:\\Users\\tahir\\.gemini\\antigravity\\scratch\\gelir_otomasyonu\\storefront\\blog\\i-k-h-z-n-kavanozda-durduran-deney-kuantum-optik-200633\\article_en.html",
+          "title": "Işık Hızını Kavanozda Durduran Deney: Kuantum Optik ve Süperiletken Fiziğinin Gizli Sını — Deep Systems Breakdown with Atlas, Lara & Kaan"
         },
         "es": {
-          "markdown_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/quantitative-decision-architecture-applying-frac-181425/article_es.md",
-          "html_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/quantitative-decision-architecture-applying-frac-181425/article_es.html",
-          "title": "Quantitative Decision Architecture: Applying Fractional Kelly Sizing to neural Infrastructure Spend — Análisis de Arquitectura con Atlas, Lara y Kaan"
+          "markdown_path": "C:\\Users\\tahir\\.gemini\\antigravity\\scratch\\gelir_otomasyonu\\storefront\\blog\\i-k-h-z-n-kavanozda-durduran-deney-kuantum-optik-200633\\article_es.md",
+          "html_path": "C:\\Users\\tahir\\.gemini\\antigravity\\scratch\\gelir_otomasyonu\\storefront\\blog\\i-k-h-z-n-kavanozda-durduran-deney-kuantum-optik-200633\\article_es.html",
+          "title": "Işık Hızını Kavanozda Durduran Deney: Kuantum Optik ve Süperiletken Fiziğinin Gizli Sını — Análisis de Arquitectura con Atlas, Lara y Kaan"
         }
       },
       "queued_for_stores": [
         "systemic-mind-store",
-        "mttgames.itch.io"
+        "gumroad",
+        "google-play"
       ],
-      "created_at_utc": "2026-11-30T18:14:26+00:00"
-    },
-    {
-      "episode_slug": "systemic-complexity-engineering-stress-and-ratio-222622",
-      "topic": "Systemic Complexity: Engineering Stress and Rational Decision Making",
-      "languages": [
-        "tr",
-        "en",
-        "es"
-      ],
-      "mascots_featured": [
-        "atlas",
-        "lara",
-        "kaan"
-      ],
-      "mascot_promo_1920x1080": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/systemic-complexity-engineering-stress-and-ratio-222622/mascot_promo_1920x1080.png",
-      "itch_mascot_promo_630x500": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/systemic-complexity-engineering-stress-and-ratio-222622/itch_mascot_promo_630x500.png",
-      "integrated_products": {
-        "elite_decision_architecture_playbook": {
-          "gumroad_url": "https://tepebasili.gumroad.com/l/elite-decision-playbook?offer_code=MIND40",
-          "itch_url": "https://mttgames.itch.io/elite-decision-playbook"
-        },
-        "neon_puzzle_engine_starter_asset_pack": {
-          "gumroad_url": "https://tepebasili.gumroad.com/l/neon-puzzle-starter-pack?offer_code=MIND40",
-          "itch_url": "https://mttgames.itch.io/neon-puzzle-engine-starter-pack"
-        }
-      },
-      "articles": {
-        "tr": {
-          "markdown_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/systemic-complexity-engineering-stress-and-ratio-222622/article_tr.md",
-          "html_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/systemic-complexity-engineering-stress-and-ratio-222622/article_tr.html",
-          "title": "Systemic Complexity: Engineering Stress and Rational Decision Making — Atlas, Lara ve Kaan ile Mimari Derinlik Analizi"
-        },
-        "en": {
-          "markdown_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/systemic-complexity-engineering-stress-and-ratio-222622/article_en.md",
-          "html_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/systemic-complexity-engineering-stress-and-ratio-222622/article_en.html",
-          "title": "Systemic Complexity: Engineering Stress and Rational Decision Making — Deep Systems Breakdown with Atlas, Lara & Kaan"
-        },
-        "es": {
-          "markdown_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/systemic-complexity-engineering-stress-and-ratio-222622/article_es.md",
-          "html_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/systemic-complexity-engineering-stress-and-ratio-222622/article_es.html",
-          "title": "Systemic Complexity: Engineering Stress and Rational Decision Making — Análisis de Arquitectura con Atlas, Lara y Kaan"
-        }
-      },
-      "queued_for_stores": [
-        "systemic-mind-store",
-        "mttgames.itch.io"
-      ],
-      "created_at_utc": "2026-11-29T22:26:22+00:00"
-    },
-    {
-      "episode_slug": "the-100k-latency-trap-how-pre-allocated-ring-buf-161325",
-      "topic": "The $100K Latency Trap: How Pre-Allocated Ring Buffers Beat direct-Scaling Kubernetes Clusters",
-      "languages": [
-        "tr",
-        "en",
-        "es"
-      ],
-      "mascots_featured": [
-        "atlas",
-        "lara",
-        "kaan"
-      ],
-      "mascot_promo_1920x1080": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/the-100k-latency-trap-how-pre-allocated-ring-buf-161325/mascot_promo_1920x1080.png",
-      "itch_mascot_promo_630x500": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/the-100k-latency-trap-how-pre-allocated-ring-buf-161325/itch_mascot_promo_630x500.png",
-      "integrated_products": {
-        "elite_decision_architecture_playbook": {
-          "gumroad_url": "https://tepebasili.gumroad.com/l/elite-decision-playbook?offer_code=MIND40",
-          "itch_url": "https://mttgames.itch.io/elite-decision-playbook"
-        },
-        "neon_puzzle_engine_starter_asset_pack": {
-          "gumroad_url": "https://tepebasili.gumroad.com/l/neon-puzzle-starter-pack?offer_code=MIND40",
-          "itch_url": "https://mttgames.itch.io/neon-puzzle-engine-starter-pack"
-        }
-      },
-      "articles": {
-        "tr": {
-          "markdown_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/the-100k-latency-trap-how-pre-allocated-ring-buf-161325/article_tr.md",
-          "html_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/the-100k-latency-trap-how-pre-allocated-ring-buf-161325/article_tr.html",
-          "title": "The $100K Latency Trap: How Pre-Allocated Ring Buffers Beat direct-Scaling Kubernetes Clusters — Atlas, Lara ve Kaan ile Mimari Derinlik Analizi"
-        },
-        "en": {
-          "markdown_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/the-100k-latency-trap-how-pre-allocated-ring-buf-161325/article_en.md",
-          "html_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/the-100k-latency-trap-how-pre-allocated-ring-buf-161325/article_en.html",
-          "title": "The $100K Latency Trap: How Pre-Allocated Ring Buffers Beat direct-Scaling Kubernetes Clusters — Deep Systems Breakdown with Atlas, Lara & Kaan"
-        },
-        "es": {
-          "markdown_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/the-100k-latency-trap-how-pre-allocated-ring-buf-161325/article_es.md",
-          "html_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/the-100k-latency-trap-how-pre-allocated-ring-buf-161325/article_es.html",
-          "title": "The $100K Latency Trap: How Pre-Allocated Ring Buffers Beat direct-Scaling Kubernetes Clusters — Análisis de Arquitectura con Atlas, Lara y Kaan"
-        }
-      },
-      "queued_for_stores": [
-        "systemic-mind-store",
-        "mttgames.itch.io"
-      ],
-      "created_at_utc": "2026-11-29T16:13:25+00:00"
-    },
-    {
-      "episode_slug": "the-100k-latency-trap-how-pre-allocated-ring-buf-150454",
-      "topic": "The $100K Latency Trap: How Pre-Allocated Ring Buffers Beat direct-Scaling Kubernetes Clusters",
-      "languages": [
-        "tr",
-        "en",
-        "es"
-      ],
-      "mascots_featured": [
-        "atlas",
-        "lara",
-        "kaan"
-      ],
-      "mascot_promo_1920x1080": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/the-100k-latency-trap-how-pre-allocated-ring-buf-150454/mascot_promo_1920x1080.png",
-      "itch_mascot_promo_630x500": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/the-100k-latency-trap-how-pre-allocated-ring-buf-150454/itch_mascot_promo_630x500.png",
-      "integrated_products": {
-        "elite_decision_architecture_playbook": {
-          "gumroad_url": "https://tepebasili.gumroad.com/l/elite-decision-playbook?offer_code=MIND40",
-          "itch_url": "https://mttgames.itch.io/elite-decision-playbook"
-        },
-        "neon_puzzle_engine_starter_asset_pack": {
-          "gumroad_url": "https://tepebasili.gumroad.com/l/neon-puzzle-starter-pack?offer_code=MIND40",
-          "itch_url": "https://mttgames.itch.io/neon-puzzle-engine-starter-pack"
-        }
-      },
-      "articles": {
-        "tr": {
-          "markdown_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/the-100k-latency-trap-how-pre-allocated-ring-buf-150454/article_tr.md",
-          "html_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/the-100k-latency-trap-how-pre-allocated-ring-buf-150454/article_tr.html",
-          "title": "The $100K Latency Trap: How Pre-Allocated Ring Buffers Beat direct-Scaling Kubernetes Clusters — Atlas, Lara ve Kaan ile Mimari Derinlik Analizi"
-        },
-        "en": {
-          "markdown_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/the-100k-latency-trap-how-pre-allocated-ring-buf-150454/article_en.md",
-          "html_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/the-100k-latency-trap-how-pre-allocated-ring-buf-150454/article_en.html",
-          "title": "The $100K Latency Trap: How Pre-Allocated Ring Buffers Beat direct-Scaling Kubernetes Clusters — Deep Systems Breakdown with Atlas, Lara & Kaan"
-        },
-        "es": {
-          "markdown_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/the-100k-latency-trap-how-pre-allocated-ring-buf-150454/article_es.md",
-          "html_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/the-100k-latency-trap-how-pre-allocated-ring-buf-150454/article_es.html",
-          "title": "The $100K Latency Trap: How Pre-Allocated Ring Buffers Beat direct-Scaling Kubernetes Clusters — Análisis de Arquitectura con Atlas, Lara y Kaan"
-        }
-      },
-      "queued_for_stores": [
-        "systemic-mind-store",
-        "mttgames.itch.io"
-      ],
-      "created_at_utc": "2026-11-29T15:04:55+00:00"
-    },
-    {
-      "episode_slug": "the-practicality-of-high-theory-decoding-costly--222431",
-      "topic": "The Practicality of High Theory: Decoding Costly Architecture Blunders",
-      "languages": [
-        "tr",
-        "en",
-        "es"
-      ],
-      "mascots_featured": [
-        "atlas",
-        "lara",
-        "kaan"
-      ],
-      "mascot_promo_1920x1080": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/the-practicality-of-high-theory-decoding-costly--222431/mascot_promo_1920x1080.png",
-      "itch_mascot_promo_630x500": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/the-practicality-of-high-theory-decoding-costly--222431/itch_mascot_promo_630x500.png",
-      "integrated_products": {
-        "elite_decision_architecture_playbook": {
-          "gumroad_url": "https://tepebasili.gumroad.com/l/elite-decision-playbook?offer_code=MIND40",
-          "itch_url": "https://mttgames.itch.io/elite-decision-playbook"
-        },
-        "neon_puzzle_engine_starter_asset_pack": {
-          "gumroad_url": "https://tepebasili.gumroad.com/l/neon-puzzle-starter-pack?offer_code=MIND40",
-          "itch_url": "https://mttgames.itch.io/neon-puzzle-engine-starter-pack"
-        }
-      },
-      "articles": {
-        "tr": {
-          "markdown_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/the-practicality-of-high-theory-decoding-costly--222431/article_tr.md",
-          "html_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/the-practicality-of-high-theory-decoding-costly--222431/article_tr.html",
-          "title": "The Practicality of High Theory: Decoding Costly Architecture Blunders — Atlas, Lara ve Kaan ile Mimari Derinlik Analizi"
-        },
-        "en": {
-          "markdown_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/the-practicality-of-high-theory-decoding-costly--222431/article_en.md",
-          "html_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/the-practicality-of-high-theory-decoding-costly--222431/article_en.html",
-          "title": "The Practicality of High Theory: Decoding Costly Architecture Blunders — Deep Systems Breakdown with Atlas, Lara & Kaan"
-        },
-        "es": {
-          "markdown_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/the-practicality-of-high-theory-decoding-costly--222431/article_es.md",
-          "html_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/the-practicality-of-high-theory-decoding-costly--222431/article_es.html",
-          "title": "The Practicality of High Theory: Decoding Costly Architecture Blunders — Análisis de Arquitectura con Atlas, Lara y Kaan"
-        }
-      },
-      "queued_for_stores": [
-        "systemic-mind-store",
-        "mttgames.itch.io"
-      ],
-      "created_at_utc": "2026-11-28T22:24:32+00:00"
-    },
-    {
-      "episode_slug": "deterministic-latency-the-unseen-cost-of-global--191338",
-      "topic": "Deterministic Latency: The Unseen Cost of Global Synchronization",
-      "languages": [
-        "tr",
-        "en",
-        "es"
-      ],
-      "mascots_featured": [
-        "atlas",
-        "lara",
-        "kaan"
-      ],
-      "mascot_promo_1920x1080": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/deterministic-latency-the-unseen-cost-of-global--191338/mascot_promo_1920x1080.png",
-      "itch_mascot_promo_630x500": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/deterministic-latency-the-unseen-cost-of-global--191338/itch_mascot_promo_630x500.png",
-      "integrated_products": {
-        "elite_decision_architecture_playbook": {
-          "gumroad_url": "https://tepebasili.gumroad.com/l/elite-decision-playbook?offer_code=MIND40",
-          "itch_url": "https://mttgames.itch.io/elite-decision-playbook"
-        },
-        "neon_puzzle_engine_starter_asset_pack": {
-          "gumroad_url": "https://tepebasili.gumroad.com/l/neon-puzzle-starter-pack?offer_code=MIND40",
-          "itch_url": "https://mttgames.itch.io/neon-puzzle-engine-starter-pack"
-        }
-      },
-      "articles": {
-        "tr": {
-          "markdown_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/deterministic-latency-the-unseen-cost-of-global--191338/article_tr.md",
-          "html_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/deterministic-latency-the-unseen-cost-of-global--191338/article_tr.html",
-          "title": "Deterministic Latency: The Unseen Cost of Global Synchronization — Atlas, Lara ve Kaan ile Mimari Derinlik Analizi"
-        },
-        "en": {
-          "markdown_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/deterministic-latency-the-unseen-cost-of-global--191338/article_en.md",
-          "html_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/deterministic-latency-the-unseen-cost-of-global--191338/article_en.html",
-          "title": "Deterministic Latency: The Unseen Cost of Global Synchronization — Deep Systems Breakdown with Atlas, Lara & Kaan"
-        },
-        "es": {
-          "markdown_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/deterministic-latency-the-unseen-cost-of-global--191338/article_es.md",
-          "html_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/deterministic-latency-the-unseen-cost-of-global--191338/article_es.html",
-          "title": "Deterministic Latency: The Unseen Cost of Global Synchronization — Análisis de Arquitectura con Atlas, Lara y Kaan"
-        }
-      },
-      "queued_for_stores": [
-        "systemic-mind-store",
-        "mttgames.itch.io"
-      ],
-      "created_at_utc": "2026-11-28T19:13:38+00:00"
-    },
-    {
-      "episode_slug": "sub-millisecond-ring-buffers-deterministic-fault-161112",
-      "topic": "Sub-Millisecond Ring Buffers & Deterministic Fault-Tolerant Kernels",
-      "languages": [
-        "tr",
-        "en",
-        "es"
-      ],
-      "mascots_featured": [
-        "atlas",
-        "lara",
-        "kaan"
-      ],
-      "mascot_promo_1920x1080": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/sub-millisecond-ring-buffers-deterministic-fault-161112/mascot_promo_1920x1080.png",
-      "itch_mascot_promo_630x500": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/sub-millisecond-ring-buffers-deterministic-fault-161112/itch_mascot_promo_630x500.png",
-      "integrated_products": {
-        "elite_decision_architecture_playbook": {
-          "gumroad_url": "https://tepebasili.gumroad.com/l/elite-decision-playbook?offer_code=MIND40",
-          "itch_url": "https://mttgames.itch.io/elite-decision-playbook"
-        },
-        "neon_puzzle_engine_starter_asset_pack": {
-          "gumroad_url": "https://tepebasili.gumroad.com/l/neon-puzzle-starter-pack?offer_code=MIND40",
-          "itch_url": "https://mttgames.itch.io/neon-puzzle-engine-starter-pack"
-        }
-      },
-      "articles": {
-        "tr": {
-          "markdown_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/sub-millisecond-ring-buffers-deterministic-fault-161112/article_tr.md",
-          "html_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/sub-millisecond-ring-buffers-deterministic-fault-161112/article_tr.html",
-          "title": "Sub-Millisecond Ring Buffers & Deterministic Fault-Tolerant Kernels — Atlas, Lara ve Kaan ile Mimari Derinlik Analizi"
-        },
-        "en": {
-          "markdown_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/sub-millisecond-ring-buffers-deterministic-fault-161112/article_en.md",
-          "html_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/sub-millisecond-ring-buffers-deterministic-fault-161112/article_en.html",
-          "title": "Sub-Millisecond Ring Buffers & Deterministic Fault-Tolerant Kernels — Deep Systems Breakdown with Atlas, Lara & Kaan"
-        },
-        "es": {
-          "markdown_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/sub-millisecond-ring-buffers-deterministic-fault-161112/article_es.md",
-          "html_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/sub-millisecond-ring-buffers-deterministic-fault-161112/article_es.html",
-          "title": "Sub-Millisecond Ring Buffers & Deterministic Fault-Tolerant Kernels — Análisis de Arquitectura con Atlas, Lara y Kaan"
-        }
-      },
-      "queued_for_stores": [
-        "systemic-mind-store",
-        "mttgames.itch.io"
-      ],
-      "created_at_utc": "2026-11-28T16:11:12+00:00"
-    },
-    {
-      "episode_slug": "quantitative-decision-architecture-applying-frac-150553",
-      "topic": "Quantitative Decision Architecture: Applying Fractional Kelly Sizing to neural Infrastructure Spend",
-      "languages": [
-        "tr",
-        "en",
-        "es"
-      ],
-      "mascots_featured": [
-        "atlas",
-        "lara",
-        "kaan"
-      ],
-      "mascot_promo_1920x1080": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/quantitative-decision-architecture-applying-frac-150553/mascot_promo_1920x1080.png",
-      "itch_mascot_promo_630x500": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/quantitative-decision-architecture-applying-frac-150553/itch_mascot_promo_630x500.png",
-      "integrated_products": {
-        "elite_decision_architecture_playbook": {
-          "gumroad_url": "https://tepebasili.gumroad.com/l/elite-decision-playbook?offer_code=MIND40",
-          "itch_url": "https://mttgames.itch.io/elite-decision-playbook"
-        },
-        "neon_puzzle_engine_starter_asset_pack": {
-          "gumroad_url": "https://tepebasili.gumroad.com/l/neon-puzzle-starter-pack?offer_code=MIND40",
-          "itch_url": "https://mttgames.itch.io/neon-puzzle-engine-starter-pack"
-        }
-      },
-      "articles": {
-        "tr": {
-          "markdown_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/quantitative-decision-architecture-applying-frac-150553/article_tr.md",
-          "html_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/quantitative-decision-architecture-applying-frac-150553/article_tr.html",
-          "title": "Quantitative Decision Architecture: Applying Fractional Kelly Sizing to neural Infrastructure Spend — Atlas, Lara ve Kaan ile Mimari Derinlik Analizi"
-        },
-        "en": {
-          "markdown_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/quantitative-decision-architecture-applying-frac-150553/article_en.md",
-          "html_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/quantitative-decision-architecture-applying-frac-150553/article_en.html",
-          "title": "Quantitative Decision Architecture: Applying Fractional Kelly Sizing to neural Infrastructure Spend — Deep Systems Breakdown with Atlas, Lara & Kaan"
-        },
-        "es": {
-          "markdown_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/quantitative-decision-architecture-applying-frac-150553/article_es.md",
-          "html_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/quantitative-decision-architecture-applying-frac-150553/article_es.html",
-          "title": "Quantitative Decision Architecture: Applying Fractional Kelly Sizing to neural Infrastructure Spend — Análisis de Arquitectura con Atlas, Lara y Kaan"
-        }
-      },
-      "queued_for_stores": [
-        "systemic-mind-store",
-        "mttgames.itch.io"
-      ],
-      "created_at_utc": "2026-11-28T15:05:54+00:00"
-    },
-    {
-      "episode_slug": "the-financial-cost-of-structural-architecture-er-235146",
-      "topic": "The Financial Cost of Structural Architecture Errors",
-      "languages": [
-        "tr",
-        "en",
-        "es"
-      ],
-      "mascots_featured": [
-        "atlas",
-        "lara",
-        "kaan"
-      ],
-      "mascot_promo_1920x1080": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/the-financial-cost-of-structural-architecture-er-235146/mascot_promo_1920x1080.png",
-      "itch_mascot_promo_630x500": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/the-financial-cost-of-structural-architecture-er-235146/itch_mascot_promo_630x500.png",
-      "integrated_products": {
-        "elite_decision_architecture_playbook": {
-          "gumroad_url": "https://tepebasili.gumroad.com/l/elite-decision-playbook?offer_code=MIND40",
-          "itch_url": "https://mttgames.itch.io/elite-decision-playbook"
-        },
-        "neon_puzzle_engine_starter_asset_pack": {
-          "gumroad_url": "https://tepebasili.gumroad.com/l/neon-puzzle-starter-pack?offer_code=MIND40",
-          "itch_url": "https://mttgames.itch.io/neon-puzzle-engine-starter-pack"
-        }
-      },
-      "articles": {
-        "tr": {
-          "markdown_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/the-financial-cost-of-structural-architecture-er-235146/article_tr.md",
-          "html_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/the-financial-cost-of-structural-architecture-er-235146/article_tr.html",
-          "title": "The Financial Cost of Structural Architecture Errors — Atlas, Lara ve Kaan ile Mimari Derinlik Analizi"
-        },
-        "en": {
-          "markdown_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/the-financial-cost-of-structural-architecture-er-235146/article_en.md",
-          "html_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/the-financial-cost-of-structural-architecture-er-235146/article_en.html",
-          "title": "The Financial Cost of Structural Architecture Errors — Deep Systems Breakdown with Atlas, Lara & Kaan"
-        },
-        "es": {
-          "markdown_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/the-financial-cost-of-structural-architecture-er-235146/article_es.md",
-          "html_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/the-financial-cost-of-structural-architecture-er-235146/article_es.html",
-          "title": "The Financial Cost of Structural Architecture Errors — Análisis de Arquitectura con Atlas, Lara y Kaan"
-        }
-      },
-      "queued_for_stores": [
-        "systemic-mind-store",
-        "mttgames.itch.io"
-      ],
-      "created_at_utc": "2026-11-27T23:51:46+00:00"
-    },
-    {
-      "episode_slug": "the-100k-latency-trap-how-pre-allocated-ring-buf-161046",
-      "topic": "The $100K Latency Trap: How Pre-Allocated Ring Buffers Beat direct-Scaling Kubernetes Clusters",
-      "languages": [
-        "tr",
-        "en",
-        "es"
-      ],
-      "mascots_featured": [
-        "atlas",
-        "lara",
-        "kaan"
-      ],
-      "mascot_promo_1920x1080": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/the-100k-latency-trap-how-pre-allocated-ring-buf-161046/mascot_promo_1920x1080.png",
-      "itch_mascot_promo_630x500": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/the-100k-latency-trap-how-pre-allocated-ring-buf-161046/itch_mascot_promo_630x500.png",
-      "integrated_products": {
-        "elite_decision_architecture_playbook": {
-          "gumroad_url": "https://tepebasili.gumroad.com/l/elite-decision-playbook?offer_code=MIND40",
-          "itch_url": "https://mttgames.itch.io/elite-decision-playbook"
-        },
-        "neon_puzzle_engine_starter_asset_pack": {
-          "gumroad_url": "https://tepebasili.gumroad.com/l/neon-puzzle-starter-pack?offer_code=MIND40",
-          "itch_url": "https://mttgames.itch.io/neon-puzzle-engine-starter-pack"
-        }
-      },
-      "articles": {
-        "tr": {
-          "markdown_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/the-100k-latency-trap-how-pre-allocated-ring-buf-161046/article_tr.md",
-          "html_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/the-100k-latency-trap-how-pre-allocated-ring-buf-161046/article_tr.html",
-          "title": "The $100K Latency Trap: How Pre-Allocated Ring Buffers Beat direct-Scaling Kubernetes Clusters — Atlas, Lara ve Kaan ile Mimari Derinlik Analizi"
-        },
-        "en": {
-          "markdown_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/the-100k-latency-trap-how-pre-allocated-ring-buf-161046/article_en.md",
-          "html_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/the-100k-latency-trap-how-pre-allocated-ring-buf-161046/article_en.html",
-          "title": "The $100K Latency Trap: How Pre-Allocated Ring Buffers Beat direct-Scaling Kubernetes Clusters — Deep Systems Breakdown with Atlas, Lara & Kaan"
-        },
-        "es": {
-          "markdown_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/the-100k-latency-trap-how-pre-allocated-ring-buf-161046/article_es.md",
-          "html_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/the-100k-latency-trap-how-pre-allocated-ring-buf-161046/article_es.html",
-          "title": "The $100K Latency Trap: How Pre-Allocated Ring Buffers Beat direct-Scaling Kubernetes Clusters — Análisis de Arquitectura con Atlas, Lara y Kaan"
-        }
-      },
-      "queued_for_stores": [
-        "systemic-mind-store",
-        "mttgames.itch.io"
-      ],
-      "created_at_utc": "2026-11-27T16:10:47+00:00"
-    },
-    {
-      "episode_slug": "sub-millisecond-ring-buffers-deterministic-fault-001221",
-      "topic": "Sub-Millisecond Ring Buffers & Deterministic Fault-Tolerant Kernels",
-      "languages": [
-        "tr",
-        "en",
-        "es"
-      ],
-      "mascots_featured": [
-        "atlas",
-        "lara",
-        "kaan"
-      ],
-      "mascot_promo_1920x1080": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/sub-millisecond-ring-buffers-deterministic-fault-001221/mascot_promo_1920x1080.png",
-      "itch_mascot_promo_630x500": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/sub-millisecond-ring-buffers-deterministic-fault-001221/itch_mascot_promo_630x500.png",
-      "integrated_products": {
-        "elite_decision_architecture_playbook": {
-          "gumroad_url": "https://tepebasili.gumroad.com/l/elite-decision-playbook?offer_code=MIND40",
-          "itch_url": "https://mttgames.itch.io/elite-decision-playbook"
-        },
-        "neon_puzzle_engine_starter_asset_pack": {
-          "gumroad_url": "https://tepebasili.gumroad.com/l/neon-puzzle-starter-pack?offer_code=MIND40",
-          "itch_url": "https://mttgames.itch.io/neon-puzzle-engine-starter-pack"
-        }
-      },
-      "articles": {
-        "tr": {
-          "markdown_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/sub-millisecond-ring-buffers-deterministic-fault-001221/article_tr.md",
-          "html_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/sub-millisecond-ring-buffers-deterministic-fault-001221/article_tr.html",
-          "title": "Sub-Millisecond Ring Buffers & Deterministic Fault-Tolerant Kernels — Atlas, Lara ve Kaan ile Mimari Derinlik Analizi"
-        },
-        "en": {
-          "markdown_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/sub-millisecond-ring-buffers-deterministic-fault-001221/article_en.md",
-          "html_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/sub-millisecond-ring-buffers-deterministic-fault-001221/article_en.html",
-          "title": "Sub-Millisecond Ring Buffers & Deterministic Fault-Tolerant Kernels — Deep Systems Breakdown with Atlas, Lara & Kaan"
-        },
-        "es": {
-          "markdown_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/sub-millisecond-ring-buffers-deterministic-fault-001221/article_es.md",
-          "html_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/sub-millisecond-ring-buffers-deterministic-fault-001221/article_es.html",
-          "title": "Sub-Millisecond Ring Buffers & Deterministic Fault-Tolerant Kernels — Análisis de Arquitectura con Atlas, Lara y Kaan"
-        }
-      },
-      "queued_for_stores": [
-        "systemic-mind-store",
-        "mttgames.itch.io"
-      ],
-      "created_at_utc": "2026-11-27T00:12:22+00:00"
-    },
-    {
-      "episode_slug": "engineering-management-traps-the-hidden-cost-of--162636",
-      "topic": "Engineering Management Traps: The Hidden Cost of Parkinson's Law",
-      "languages": [
-        "tr",
-        "en",
-        "es"
-      ],
-      "mascots_featured": [
-        "atlas",
-        "lara",
-        "kaan"
-      ],
-      "mascot_promo_1920x1080": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/engineering-management-traps-the-hidden-cost-of--162636/mascot_promo_1920x1080.png",
-      "itch_mascot_promo_630x500": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/engineering-management-traps-the-hidden-cost-of--162636/itch_mascot_promo_630x500.png",
-      "integrated_products": {
-        "elite_decision_architecture_playbook": {
-          "gumroad_url": "https://tepebasili.gumroad.com/l/elite-decision-playbook?offer_code=MIND40",
-          "itch_url": "https://mttgames.itch.io/elite-decision-playbook"
-        },
-        "neon_puzzle_engine_starter_asset_pack": {
-          "gumroad_url": "https://tepebasili.gumroad.com/l/neon-puzzle-starter-pack?offer_code=MIND40",
-          "itch_url": "https://mttgames.itch.io/neon-puzzle-engine-starter-pack"
-        }
-      },
-      "articles": {
-        "tr": {
-          "markdown_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/engineering-management-traps-the-hidden-cost-of--162636/article_tr.md",
-          "html_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/engineering-management-traps-the-hidden-cost-of--162636/article_tr.html",
-          "title": "Engineering Management Traps: The Hidden Cost of Parkinson's Law — Atlas, Lara ve Kaan ile Mimari Derinlik Analizi"
-        },
-        "en": {
-          "markdown_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/engineering-management-traps-the-hidden-cost-of--162636/article_en.md",
-          "html_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/engineering-management-traps-the-hidden-cost-of--162636/article_en.html",
-          "title": "Engineering Management Traps: The Hidden Cost of Parkinson's Law — Deep Systems Breakdown with Atlas, Lara & Kaan"
-        },
-        "es": {
-          "markdown_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/engineering-management-traps-the-hidden-cost-of--162636/article_es.md",
-          "html_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/engineering-management-traps-the-hidden-cost-of--162636/article_es.html",
-          "title": "Engineering Management Traps: The Hidden Cost of Parkinson's Law — Análisis de Arquitectura con Atlas, Lara y Kaan"
-        }
-      },
-      "queued_for_stores": [
-        "systemic-mind-store",
-        "mttgames.itch.io"
-      ],
-      "created_at_utc": "2026-11-26T16:26:37+00:00"
-    },
-    {
-      "episode_slug": "the-cost-of-one-millisecond-invisible-chokepoint-204744",
-      "topic": "The Cost of One Millisecond: Invisible chokepoints in Distributed Systems",
-      "languages": [
-        "tr",
-        "en",
-        "es"
-      ],
-      "mascots_featured": [
-        "atlas",
-        "lara",
-        "kaan"
-      ],
-      "mascot_promo_1920x1080": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/the-cost-of-one-millisecond-invisible-chokepoint-204744/mascot_promo_1920x1080.png",
-      "itch_mascot_promo_630x500": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/the-cost-of-one-millisecond-invisible-chokepoint-204744/itch_mascot_promo_630x500.png",
-      "integrated_products": {
-        "elite_decision_architecture_playbook": {
-          "gumroad_url": "https://tepebasili.gumroad.com/l/elite-decision-playbook?offer_code=MIND40",
-          "itch_url": "https://mttgames.itch.io/elite-decision-playbook"
-        },
-        "neon_puzzle_engine_starter_asset_pack": {
-          "gumroad_url": "https://tepebasili.gumroad.com/l/neon-puzzle-starter-pack?offer_code=MIND40",
-          "itch_url": "https://mttgames.itch.io/neon-puzzle-engine-starter-pack"
-        }
-      },
-      "articles": {
-        "tr": {
-          "markdown_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/the-cost-of-one-millisecond-invisible-chokepoint-204744/article_tr.md",
-          "html_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/the-cost-of-one-millisecond-invisible-chokepoint-204744/article_tr.html",
-          "title": "The Cost of One Millisecond: Invisible chokepoints in Distributed Systems — Atlas, Lara ve Kaan ile Mimari Derinlik Analizi"
-        },
-        "en": {
-          "markdown_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/the-cost-of-one-millisecond-invisible-chokepoint-204744/article_en.md",
-          "html_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/the-cost-of-one-millisecond-invisible-chokepoint-204744/article_en.html",
-          "title": "The Cost of One Millisecond: Invisible chokepoints in Distributed Systems — Deep Systems Breakdown with Atlas, Lara & Kaan"
-        },
-        "es": {
-          "markdown_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/the-cost-of-one-millisecond-invisible-chokepoint-204744/article_es.md",
-          "html_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/the-cost-of-one-millisecond-invisible-chokepoint-204744/article_es.html",
-          "title": "The Cost of One Millisecond: Invisible chokepoints in Distributed Systems — Análisis de Arquitectura con Atlas, Lara y Kaan"
-        }
-      },
-      "queued_for_stores": [
-        "systemic-mind-store",
-        "mttgames.itch.io"
-      ],
-      "created_at_utc": "2026-11-25T20:47:44+00:00"
-    },
-    {
-      "episode_slug": "quantitative-decision-architecture-applying-frac-165430",
-      "topic": "Quantitative Decision Architecture: Applying Fractional Kelly Sizing to neural Infrastructure Spend",
-      "languages": [
-        "tr",
-        "en",
-        "es"
-      ],
-      "mascots_featured": [
-        "atlas",
-        "lara",
-        "kaan"
-      ],
-      "mascot_promo_1920x1080": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/quantitative-decision-architecture-applying-frac-165430/mascot_promo_1920x1080.png",
-      "itch_mascot_promo_630x500": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/quantitative-decision-architecture-applying-frac-165430/itch_mascot_promo_630x500.png",
-      "integrated_products": {
-        "elite_decision_architecture_playbook": {
-          "gumroad_url": "https://tepebasili.gumroad.com/l/elite-decision-playbook?offer_code=MIND40",
-          "itch_url": "https://mttgames.itch.io/elite-decision-playbook"
-        },
-        "neon_puzzle_engine_starter_asset_pack": {
-          "gumroad_url": "https://tepebasili.gumroad.com/l/neon-puzzle-starter-pack?offer_code=MIND40",
-          "itch_url": "https://mttgames.itch.io/neon-puzzle-engine-starter-pack"
-        }
-      },
-      "articles": {
-        "tr": {
-          "markdown_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/quantitative-decision-architecture-applying-frac-165430/article_tr.md",
-          "html_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/quantitative-decision-architecture-applying-frac-165430/article_tr.html",
-          "title": "Quantitative Decision Architecture: Applying Fractional Kelly Sizing to neural Infrastructure Spend — Atlas, Lara ve Kaan ile Mimari Derinlik Analizi"
-        },
-        "en": {
-          "markdown_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/quantitative-decision-architecture-applying-frac-165430/article_en.md",
-          "html_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/quantitative-decision-architecture-applying-frac-165430/article_en.html",
-          "title": "Quantitative Decision Architecture: Applying Fractional Kelly Sizing to neural Infrastructure Spend — Deep Systems Breakdown with Atlas, Lara & Kaan"
-        },
-        "es": {
-          "markdown_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/quantitative-decision-architecture-applying-frac-165430/article_es.md",
-          "html_path": "/home/runner/work/systemic-mind-autonomous-empire/systemic-mind-autonomous-empire/storefront/blog/quantitative-decision-architecture-applying-frac-165430/article_es.html",
-          "title": "Quantitative Decision Architecture: Applying Fractional Kelly Sizing to neural Infrastructure Spend — Análisis de Arquitectura con Atlas, Lara y Kaan"
-        }
-      },
-      "queued_for_stores": [
-        "systemic-mind-store",
-        "mttgames.itch.io"
-      ],
-      "created_at_utc": "2026-11-25T16:54:31+00:00"
+      "created_at_utc": "2026-11-30T20:06:33+00:00"
     },
     {
       "episode_slug": "the-parkinson-principle-how-perfectionism-destro-001223",
@@ -692,11 +70,11 @@
       "integrated_products": {
         "elite_decision_architecture_playbook": {
           "gumroad_url": "https://tepebasili.gumroad.com/l/elite-decision-playbook?offer_code=MIND40",
-          "itch_url": "https://mttgames.itch.io/elite-decision-playbook"
+          "itch_url": "https://tepebasili.gumroad.com/l/elite-decision-playbook?offer_code=MIND40"
         },
         "neon_puzzle_engine_starter_asset_pack": {
           "gumroad_url": "https://tepebasili.gumroad.com/l/neon-puzzle-starter-pack?offer_code=MIND40",
-          "itch_url": "https://mttgames.itch.io/neon-puzzle-engine-starter-pack"
+          "itch_url": "https://tepebasili.gumroad.com/l/neon-puzzle-starter-pack?offer_code=MIND40"
         }
       },
       "articles": {
@@ -718,7 +96,7 @@
       },
       "queued_for_stores": [
         "systemic-mind-store",
-        "mttgames.itch.io"
+        "google-play"
       ],
       "created_at_utc": "2026-11-25T00:12:23+00:00"
     },
@@ -740,11 +118,11 @@
       "integrated_products": {
         "elite_decision_architecture_playbook": {
           "gumroad_url": "https://tepebasili.gumroad.com/l/elite-decision-playbook?offer_code=MIND40",
-          "itch_url": "https://mttgames.itch.io/elite-decision-playbook"
+          "itch_url": "https://tepebasili.gumroad.com/l/elite-decision-playbook?offer_code=MIND40"
         },
         "neon_puzzle_engine_starter_asset_pack": {
           "gumroad_url": "https://tepebasili.gumroad.com/l/neon-puzzle-starter-pack?offer_code=MIND40",
-          "itch_url": "https://mttgames.itch.io/neon-puzzle-engine-starter-pack"
+          "itch_url": "https://tepebasili.gumroad.com/l/neon-puzzle-starter-pack?offer_code=MIND40"
         }
       },
       "articles": {
@@ -766,7 +144,7 @@
       },
       "queued_for_stores": [
         "systemic-mind-store",
-        "mttgames.itch.io"
+        "google-play"
       ],
       "created_at_utc": "2026-11-24T23:19:38+00:00"
     },
@@ -788,11 +166,11 @@
       "integrated_products": {
         "elite_decision_architecture_playbook": {
           "gumroad_url": "https://tepebasili.gumroad.com/l/elite-decision-playbook?offer_code=MIND40",
-          "itch_url": "https://mttgames.itch.io/elite-decision-playbook"
+          "itch_url": "https://tepebasili.gumroad.com/l/elite-decision-playbook?offer_code=MIND40"
         },
         "neon_puzzle_engine_starter_asset_pack": {
           "gumroad_url": "https://tepebasili.gumroad.com/l/neon-puzzle-starter-pack?offer_code=MIND40",
-          "itch_url": "https://mttgames.itch.io/neon-puzzle-engine-starter-pack"
+          "itch_url": "https://tepebasili.gumroad.com/l/neon-puzzle-starter-pack?offer_code=MIND40"
         }
       },
       "articles": {
@@ -814,7 +192,7 @@
       },
       "queued_for_stores": [
         "systemic-mind-store",
-        "mttgames.itch.io"
+        "google-play"
       ],
       "created_at_utc": "2026-11-24T22:09:33+00:00"
     },
@@ -836,11 +214,11 @@
       "integrated_products": {
         "elite_decision_architecture_playbook": {
           "gumroad_url": "https://tepebasili.gumroad.com/l/elite-decision-playbook?offer_code=MIND40",
-          "itch_url": "https://mttgames.itch.io/elite-decision-playbook"
+          "itch_url": "https://tepebasili.gumroad.com/l/elite-decision-playbook?offer_code=MIND40"
         },
         "neon_puzzle_engine_starter_asset_pack": {
           "gumroad_url": "https://tepebasili.gumroad.com/l/neon-puzzle-starter-pack?offer_code=MIND40",
-          "itch_url": "https://mttgames.itch.io/neon-puzzle-engine-starter-pack"
+          "itch_url": "https://tepebasili.gumroad.com/l/neon-puzzle-starter-pack?offer_code=MIND40"
         }
       },
       "articles": {
@@ -862,7 +240,7 @@
       },
       "queued_for_stores": [
         "systemic-mind-store",
-        "mttgames.itch.io"
+        "google-play"
       ],
       "created_at_utc": "2026-11-24T21:25:53+00:00"
     },
@@ -884,11 +262,11 @@
       "integrated_products": {
         "elite_decision_architecture_playbook": {
           "gumroad_url": "https://tepebasili.gumroad.com/l/elite-decision-playbook?offer_code=MIND40",
-          "itch_url": "https://mttgames.itch.io/elite-decision-playbook"
+          "itch_url": "https://tepebasili.gumroad.com/l/elite-decision-playbook?offer_code=MIND40"
         },
         "neon_puzzle_engine_starter_asset_pack": {
           "gumroad_url": "https://tepebasili.gumroad.com/l/neon-puzzle-starter-pack?offer_code=MIND40",
-          "itch_url": "https://mttgames.itch.io/neon-puzzle-engine-starter-pack"
+          "itch_url": "https://tepebasili.gumroad.com/l/neon-puzzle-starter-pack?offer_code=MIND40"
         }
       },
       "articles": {
@@ -910,7 +288,7 @@
       },
       "queued_for_stores": [
         "systemic-mind-store",
-        "mttgames.itch.io"
+        "google-play"
       ],
       "created_at_utc": "2026-11-24T19:14:38+00:00"
     },
@@ -932,11 +310,11 @@
       "integrated_products": {
         "elite_decision_architecture_playbook": {
           "gumroad_url": "https://tepebasili.gumroad.com/l/elite-decision-playbook?offer_code=MIND40",
-          "itch_url": "https://mttgames.itch.io/elite-decision-playbook"
+          "itch_url": "https://tepebasili.gumroad.com/l/elite-decision-playbook?offer_code=MIND40"
         },
         "neon_puzzle_engine_starter_asset_pack": {
           "gumroad_url": "https://tepebasili.gumroad.com/l/neon-puzzle-starter-pack?offer_code=MIND40",
-          "itch_url": "https://mttgames.itch.io/neon-puzzle-engine-starter-pack"
+          "itch_url": "https://tepebasili.gumroad.com/l/neon-puzzle-starter-pack?offer_code=MIND40"
         }
       },
       "articles": {
@@ -958,7 +336,7 @@
       },
       "queued_for_stores": [
         "systemic-mind-store",
-        "mttgames.itch.io"
+        "google-play"
       ],
       "created_at_utc": "2026-11-24T18:42:35+00:00"
     },
@@ -980,11 +358,11 @@
       "integrated_products": {
         "elite_decision_architecture_playbook": {
           "gumroad_url": "https://tepebasili.gumroad.com/l/elite-decision-playbook?offer_code=MIND40",
-          "itch_url": "https://mttgames.itch.io/elite-decision-playbook"
+          "itch_url": "https://tepebasili.gumroad.com/l/elite-decision-playbook?offer_code=MIND40"
         },
         "neon_puzzle_engine_starter_asset_pack": {
           "gumroad_url": "https://tepebasili.gumroad.com/l/neon-puzzle-starter-pack?offer_code=MIND40",
-          "itch_url": "https://mttgames.itch.io/neon-puzzle-engine-starter-pack"
+          "itch_url": "https://tepebasili.gumroad.com/l/neon-puzzle-starter-pack?offer_code=MIND40"
         }
       },
       "articles": {
@@ -1006,7 +384,7 @@
       },
       "queued_for_stores": [
         "systemic-mind-store",
-        "mttgames.itch.io"
+        "google-play"
       ],
       "created_at_utc": "2026-11-24T17:06:57+00:00"
     },
@@ -1028,11 +406,11 @@
       "integrated_products": {
         "elite_decision_architecture_playbook": {
           "gumroad_url": "https://tepebasili.gumroad.com/l/elite-decision-playbook?offer_code=MIND40",
-          "itch_url": "https://mttgames.itch.io/elite-decision-playbook"
+          "itch_url": "https://tepebasili.gumroad.com/l/elite-decision-playbook?offer_code=MIND40"
         },
         "neon_puzzle_engine_starter_asset_pack": {
           "gumroad_url": "https://tepebasili.gumroad.com/l/neon-puzzle-starter-pack?offer_code=MIND40",
-          "itch_url": "https://mttgames.itch.io/neon-puzzle-engine-starter-pack"
+          "itch_url": "https://tepebasili.gumroad.com/l/neon-puzzle-starter-pack?offer_code=MIND40"
         }
       },
       "articles": {
@@ -1054,7 +432,7 @@
       },
       "queued_for_stores": [
         "systemic-mind-store",
-        "mttgames.itch.io"
+        "google-play"
       ],
       "created_at_utc": "2026-11-24T16:44:39+00:00"
     },
@@ -1076,11 +454,11 @@
       "integrated_products": {
         "elite_decision_architecture_playbook": {
           "gumroad_url": "https://tepebasili.gumroad.com/l/elite-decision-playbook?offer_code=MIND40",
-          "itch_url": "https://mttgames.itch.io/elite-decision-playbook"
+          "itch_url": "https://tepebasili.gumroad.com/l/elite-decision-playbook?offer_code=MIND40"
         },
         "neon_puzzle_engine_starter_asset_pack": {
           "gumroad_url": "https://tepebasili.gumroad.com/l/neon-puzzle-starter-pack?offer_code=MIND40",
-          "itch_url": "https://mttgames.itch.io/neon-puzzle-engine-starter-pack"
+          "itch_url": "https://tepebasili.gumroad.com/l/neon-puzzle-starter-pack?offer_code=MIND40"
         }
       },
       "articles": {
@@ -1102,7 +480,7 @@
       },
       "queued_for_stores": [
         "systemic-mind-store",
-        "mttgames.itch.io"
+        "google-play"
       ],
       "created_at_utc": "2026-11-24T02:44:48+00:00"
     },
@@ -1124,11 +502,11 @@
       "integrated_products": {
         "elite_decision_architecture_playbook": {
           "gumroad_url": "https://tepebasili.gumroad.com/l/elite-decision-playbook?offer_code=MIND40",
-          "itch_url": "https://mttgames.itch.io/elite-decision-playbook"
+          "itch_url": "https://tepebasili.gumroad.com/l/elite-decision-playbook?offer_code=MIND40"
         },
         "neon_puzzle_engine_starter_asset_pack": {
           "gumroad_url": "https://tepebasili.gumroad.com/l/neon-puzzle-starter-pack?offer_code=MIND40",
-          "itch_url": "https://mttgames.itch.io/neon-puzzle-engine-starter-pack"
+          "itch_url": "https://tepebasili.gumroad.com/l/neon-puzzle-starter-pack?offer_code=MIND40"
         }
       },
       "articles": {
@@ -1150,7 +528,7 @@
       },
       "queued_for_stores": [
         "systemic-mind-store",
-        "mttgames.itch.io"
+        "google-play"
       ],
       "created_at_utc": "2026-11-21T21:00:30+00:00"
     },
@@ -1172,11 +550,11 @@
       "integrated_products": {
         "elite_decision_architecture_playbook": {
           "gumroad_url": "https://tepebasili.gumroad.com/l/elite-decision-playbook?offer_code=MIND40",
-          "itch_url": "https://mttgames.itch.io/elite-decision-playbook"
+          "itch_url": "https://tepebasili.gumroad.com/l/elite-decision-playbook?offer_code=MIND40"
         },
         "neon_puzzle_engine_starter_asset_pack": {
           "gumroad_url": "https://tepebasili.gumroad.com/l/neon-puzzle-starter-pack?offer_code=MIND40",
-          "itch_url": "https://mttgames.itch.io/neon-puzzle-engine-starter-pack"
+          "itch_url": "https://tepebasili.gumroad.com/l/neon-puzzle-starter-pack?offer_code=MIND40"
         }
       },
       "articles": {
@@ -1198,7 +576,7 @@
       },
       "queued_for_stores": [
         "systemic-mind-store",
-        "mttgames.itch.io"
+        "google-play"
       ],
       "created_at_utc": "2026-11-21T19:54:44+00:00"
     }

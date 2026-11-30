@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-18T16:02:54.662474+00:00",
+  "updated_at": "2026-11-30T19:40:35.837574+00:00",
   "daily_cap_per_platform": 2,
   "items": [
     {
@@ -23,12 +23,6 @@
       "youtube_url": "https://www.youtube.com/shorts/zJjeOm2zSYY",
       "youtube_long_url": "https://www.youtube.com/watch?v=HyqCq8aMciM",
       "tools_url": "https://ttepebasili.github.io/systemic-mind-store/tools/",
-      "affiliate_links": {
-        "cloud-finops": "https://ttepebasili.github.io/systemic-mind-store/go/cloud-finops/",
-        "gpu-compute": "https://ttepebasili.github.io/systemic-mind-store/go/gpu-compute/",
-        "studio-voice": "https://ttepebasili.github.io/systemic-mind-store/go/studio-voice/",
-        "vip-blueprint": "https://ttepebasili.github.io/systemic-mind-store/go/vip-blueprint/"
-      },
       "tiktok_ready": true,
       "instagram_reels_ready": true,
       "published_at_utc": "2026-11-16T21:59:16.833265+00:00"
@@ -82,7 +76,6 @@
       "title": "Stop Paying $300/Mo for AI Stacks: Zero-Cost Python Pipeline #Shorts",
       "hook_first_3s": "Stop paying $300 a month for fragile AI automation stacks that break every weekend.",
       "youtube_url": "https://www.youtube.com/watch?v=Be4oeJJDGic",
-      "public_lufs14_mp4_url": "https://github.com/ttepebasili/systemic-mind-store/releases/download/v1.0.0-digital-store/omni_Be4oeJJDGic_lufs14.mp4",
       "lufs_integrated": -15.02,
       "coupon_code": "MIND40",
       "platforms": {
@@ -145,7 +138,6 @@
       "title": "Stop Paying $300/Mo for AI Stacks: Zero-Cost Python Pipeline #Shorts",
       "hook_first_3s": "Stop paying $300 a month for fragile AI automation stacks that break every weekend.",
       "youtube_url": "",
-      "public_lufs14_mp4_url": "https://github.com/ttepebasili/systemic-mind-store/releases/download/v1.0.0-digital-store/omni_sha_830191eead55d361_lufs14.mp4",
       "lufs_integrated": -15.03,
       "coupon_code": "MIND40",
       "platforms": {
@@ -208,7 +200,6 @@
       "title": "The Cognitive & Neon Game Architect Pro Bundle (Playbook + 2D/3D Engines + AI Prompt Vault)",
       "hook_first_3s": "Stop building flat prototypes and blind roadmaps—deploy the exact 40-70 & 3D solver stack in 15 minutes.",
       "youtube_url": "https://www.youtube.com/watch?v=Ol9YDjlj6II",
-      "public_lufs14_mp4_url": "https://github.com/ttepebasili/systemic-mind-store/releases/download/v1.0.0-digital-store/omni_Ol9YDjlj6II_lufs14.mp4",
       "lufs_integrated": -14.86,
       "coupon_code": "MIND40",
       "platforms": {
