@@ -1,7 +1,7 @@
 {
   "game": "neon_flow_3d",
-  "studio": "Prism Veld / MTT Games",
+  "title": "Prism Flow 3D: Quantum Link",
   "version": 11,
-  "fps_target": 60,
-  "updated_at": "2026-11-17T16:43:08.902913+00:00"
+  "fps": 60,
+  "updated_at": "2026-11-30T20:18:38.662220+00:00"
 }

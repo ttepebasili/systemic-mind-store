@@ -1,7 +1,7 @@
 {
   "game": "memory_matrix",
-  "studio": "Prism Veld / MTT Games",
+  "title": "Prism Matrix: Spatial Recall 3D",
   "version": 12,
-  "fps_target": 60,
-  "updated_at": "2026-11-17T16:43:09.419518+00:00"
+  "fps": 60,
+  "updated_at": "2026-11-30T20:18:38.700308+00:00"
 }

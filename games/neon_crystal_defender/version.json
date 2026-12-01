@@ -1,7 +1,7 @@
 {
   "game": "neon_crystal_defender",
-  "studio": "Prism Veld / MTT Games",
+  "title": "Prism Bastion: Crystal Defender 3D",
   "version": 13,
-  "fps_target": 60,
-  "updated_at": "2026-11-17T16:43:10.034860+00:00"
+  "fps": 60,
+  "updated_at": "2026-11-30T20:18:38.733457+00:00"
 }
