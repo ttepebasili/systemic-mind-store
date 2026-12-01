@@ -3,189 +3,162 @@
 <head>
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"/>
-<title>Systemic Mind &amp; MTT Games — Official Storefront, Mobile Games &amp; Digital Toolkits</title>
-<script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.5.0/model-viewer.min.js"></script>
+<title>MTT Studios — SIGNAL: 2049, MTT Arcade &amp; Digital Editions</title>
 <style>
   :root {
-    --bg:#060a14; --panel:#0f172a; --card:#111c33; --border:#1e293b;
-    --cyan:#38bdf8; --gold:#facc15; --emerald:#10b981; --rose:#f43f5e;
-    --text:#f8fafc; --muted:#94a3b8;
+    --bg: #040814;
+    --panel: #0a1428;
+    --card: #0e1a33;
+    --border: rgba(148, 179, 219, 0.18);
+    --cyan: #00e5ff;
+    --amber: #ff6b2b;
+    --emerald: #10b981;
+    --text: #f4f8ff;
+    --muted: #9bb1cf;
   }
-  * { box-sizing:border-box; font-family:'Segoe UI',system-ui,-apple-system,sans-serif; }
-  body { margin:0; background:var(--bg); color:var(--text); line-height:1.55; }
-  .wrap { max-width:1280px; margin:0 auto; padding:24px 16px 64px; }
+  * { box-sizing: border-box; font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; }
+  body { margin: 0; background: var(--bg); color: var(--text); line-height: 1.55; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 32px 18px 64px; }
+  .brand-bar {
+    display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px;
+    margin-bottom: 24px; font-size: 13px; color: var(--muted);
+  }
+  .brand-bar strong { color: var(--cyan); letter-spacing: 1.6px; text-transform: uppercase; font-size: 12px; }
+  .brand-links { display: flex; gap: 18px; }
+  .brand-links a { color: var(--muted); text-decoration: none; font-weight: 600; }
+  .brand-links a:hover { color: var(--text); }
   .hero {
-    background:linear-gradient(135deg,#0f172a 0%,#0b1329 55%,#172554 100%);
-    border:1px solid var(--cyan); border-radius:20px; padding:28px; margin-bottom:24px;
-    display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:18px;
+    background: radial-gradient(circle at 80% 20%, rgba(0, 229, 255, 0.14), transparent 55%),
+                radial-gradient(circle at 15% 85%, rgba(255, 107, 43, 0.12), transparent 50%),
+                linear-gradient(145deg, #071024, #0c1732);
+    border: 1px solid rgba(0, 229, 255, 0.35);
+    border-radius: 22px;
+    padding: 36px 28px;
+    margin-bottom: 34px;
   }
-  .hero h1 { margin:0 0 8px; font-size:clamp(22px,4vw,30px); }
-  .pbr-bar {
-    background:var(--panel); border:1px solid var(--border); border-radius:14px;
-    padding:14px 18px; margin-bottom:24px; display:flex; flex-wrap:wrap; gap:16px; align-items:center;
-  }
-  .pbr-bar label { font-size:13px; color:var(--muted); font-weight:600; display:flex; align-items:center; gap:8px; }
-  .sec-title { font-size:21px; color:var(--gold); margin:30px 0 14px; border-left:4px solid var(--cyan); padding-left:12px; }
-  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr)); gap:20px; }
-  .card { background:var(--card); border:1px solid var(--border); border-radius:18px; overflow:hidden; display:flex; flex-direction:column; }
-  .flagship-card { border:1.5px solid var(--emerald); box-shadow:0 12px 32px rgba(16,185,129,0.12); }
-  .featured-card { border:1.5px solid rgba(56,189,248,0.45); }
-  .bundle-card { border-color:var(--gold); }
-  .viewer-wrap { position:relative; height:290px; background:radial-gradient(circle at 50% 40%,#172554,#060a14); }
-  model-viewer { width:100%; height:100%; --poster-color:transparent; }
-  .badge-qa, .badge-pack {
-    position:absolute; top:12px; left:12px; padding:5px 10px; border-radius:999px;
-    font-size:11.5px; font-weight:800; background:rgba(6,10,20,0.86); border:1px solid var(--cyan); color:var(--cyan);
-  }
-  .badge-pack { border-color:var(--gold); color:var(--gold); }
-  .pill-live {
-    display:inline-block; width:fit-content; padding:4px 10px; border-radius:999px;
-    font-size:11px; font-weight:800; background:rgba(16,185,129,0.16); color:#34d399; border:1px solid rgba(16,185,129,0.4); margin-bottom:8px;
-  }
-  .pill-prod {
-    display:inline-block; width:fit-content; padding:4px 10px; border-radius:999px;
-    font-size:11px; font-weight:800; background:rgba(250,204,21,0.14); color:var(--gold); border:1px solid rgba(250,204,21,0.38); margin-bottom:8px;
-  }
-  .card-body { padding:20px; display:flex; flex-direction:column; flex:1; }
-  .meta-tag { font-size:11px; font-weight:800; color:var(--cyan); letter-spacing:0.6px; }
-  .card-body h3 { margin:6px 0 8px; font-size:19px; }
-  .muted { color:var(--muted); font-size:13.8px; margin:0 0 16px; flex:1; }
-  .cta-grid { display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-top:auto; }
+  .kicker { font-size: 11.5px; font-weight: 800; letter-spacing: 1.8px; color: var(--cyan); text-transform: uppercase; margin-bottom: 8px; }
+  .hero h1 { margin: 0 0 10px; font-size: clamp(26px, 4.5vw, 38px); letter-spacing: -0.5px; }
+  .hero p { margin: 0 0 22px; max-width: 640px; color: var(--muted); font-size: 15.5px; }
+  .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
   .btn {
-    display:inline-flex; align-items:center; justify-content:center; padding:10px 12px;
-    border-radius:10px; font-size:12.8px; font-weight:800; text-decoration:none; text-align:center;
-    transition:transform .12s ease, opacity .12s ease; cursor:pointer; border:none;
+    display: inline-flex; align-items: center; justify-content: center;
+    padding: 12px 20px; border-radius: 12px; font-size: 14px; font-weight: 800;
+    text-decoration: none; transition: transform 0.14s ease, opacity 0.14s ease;
   }
-  .btn:hover { transform:translateY(-1px); opacity:0.94; }
-  .btn-itch { background:#fa5c5c; color:#fff; }
-  .btn-gumroad { background:#ff90e8; color:#090d16; }
-  .btn-shopier { background:#38bdf8; color:#06101e; }
-  .btn-play { background:#10b981; color:#04130e; }
-  .btn-launch { width:100%; margin-bottom:10px; background:var(--gold); color:#070b14; padding:11px 14px; }
+  .btn:hover { transform: translateY(-1px); opacity: 0.94; }
+  .btn-primary { background: var(--cyan); color: #040814; }
+  .btn-amber { background: var(--amber); color: #040814; }
+  .btn-play { background: var(--emerald); color: #04130e; }
+  .btn-outline { background: transparent; color: var(--text); border: 1px solid var(--border); }
+  .sec-title { font-size: 19px; font-weight: 800; margin: 36px 0 14px; color: var(--text); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; }
+  .card {
+    background: var(--card); border: 1px solid var(--border); border-radius: 18px;
+    padding: 22px; display: flex; flex-direction: column; gap: 10px;
+  }
+  .card-tag { font-size: 11px; font-weight: 800; letter-spacing: 1px; color: var(--cyan); text-transform: uppercase; }
+  .card h3 { margin: 0; font-size: 18px; }
+  .card p { margin: 0; font-size: 13.8px; color: var(--muted); flex: 1; }
+  .card-foot { margin-top: 10px; display: flex; gap: 10px; flex-wrap: wrap; }
   .site-footer {
-    margin-top:42px; padding-top:20px; border-top:1px solid var(--border);
-    display:flex; flex-wrap:wrap; justify-content:space-between; gap:12px; font-size:13px; color:var(--muted);
+    margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--border);
+    display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px;
+    font-size: 13px; color: var(--muted);
   }
-  .site-footer a { color:var(--cyan); text-decoration:none; font-weight:600; }
-  @media (max-width:600px) {
-    .hero { padding:20px 16px; }
-    .cta-grid { grid-template-columns:1fr; }
-  }
+  .site-footer a { color: var(--cyan); text-decoration: none; font-weight: 600; }
 </style>
 </head>
 <body>
 <div class="wrap">
-  <header class="hero">
-    <div>
-      <div style="font-size:12px;font-weight:800;color:var(--gold);margin-bottom:4px;letter-spacing:0.8px;">SYSTEMIC MIND &times; MTT GAMES — OFFICIAL STOREFRONT</div>
-      <h1>Mobile Games, Executive Playbooks &amp; 3D Engine Assets</h1>
-      <div style="color:var(--muted);font-size:14px;">Google Play Flagship: <code>com.mttgames.lightpath</code> &bull; Digital Toolkits &amp; 360° PBR Showcase</div>
+  <nav class="brand-bar">
+    <strong>MTT STUDIOS</strong>
+    <div class="brand-links">
+      <a href="#signal-2049">SIGNAL: 2049</a>
+      <a href="#mtt-arcade">MTT Arcade</a>
+      <a href="#editions">Digital Editions</a>
+      <a href="./privacy.html">Privacy</a>
     </div>
-    <div style="display:flex;gap:10px;flex-wrap:wrap;">
-      <a class="btn btn-play" style="padding:12px 18px;font-size:13.5px;" href="https://play.google.com/store/apps/details?id=com.mttgames.lightpath" target="_blank" rel="noopener">Google Play: Light Path</a>
-      <a class="btn btn-gumroad" style="padding:12px 18px;font-size:13.5px;" href="https://tepebasili.gumroad.com/l/all-access-mega-bundle?offer_code=MIND40" target="_blank" rel="noopener">Gumroad Bundle (40% OFF: MIND40)</a>
-      <a class="btn btn-shopier" style="padding:12px 16px;font-size:13px;" href="tools/">Web Tools</a>
-      <a class="btn btn-shopier" style="padding:12px 16px;font-size:13px;" href="games/">WebGL Arcade</a>
-      <a class="btn btn-shopier" style="padding:12px 16px;font-size:13px;" href="./privacy.html">Privacy Policy</a>
+  </nav>
+
+  <section class="hero" id="signal-2049">
+    <div class="kicker">ORIGINAL ANIMATED SCI-FI SERIES</div>
+    <h1>SIGNAL: 2049</h1>
+    <p>An encrypted transmission arrives from 72 hours in the future. Follow Kai, Lyra, and station hologram NORA across Season 1—vertical transmissions every Tuesday and Friday, extended 16:9 chapters every Sunday.</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" id="watch-signal-btn" href="https://www.youtube.com/channel/UC0FszzuBK9lSJftH7wX3YRQ" target="_blank" rel="noopener">Watch SIGNAL: 2049 on YouTube</a>
+      <a class="btn btn-amber" href="https://youtu.be/iEDph1Z6pdM" target="_blank" rel="noopener">Watch Episode 1</a>
+      <a class="btn btn-outline" href="https://play.google.com/store/apps/details?id=com.mttgames.lightpath" target="_blank" rel="noopener">Get MTT Arcade on Google Play</a>
     </div>
-  </header>
-
-  <h2 class="sec-title">Flagship Google Play Game &amp; Featured Digital Products</h2>
-  <div class="grid">
-    <article class="card flagship-card" id="light-path-3d-laser-puzzle">
-      <div class="card-body">
-        <span class="pill-live">GOOGLE PLAY &bull; LIVE (v65)</span>
-        <div class="meta-tag">MTT GAMES &bull; ANDROID PUZZLE (com.mttgames.lightpath)</div>
-        <h3>Light Path: 3D Laser Puzzle</h3>
-        <p class="muted">Guide golden laser conduits across refractive crystal shrines and obsidian mirrors at locked 60 FPS. Includes 50+ handcrafted optical logic arenas and seasonal challenges.</p>
-        <a class="btn btn-play" style="width:100%;margin-bottom:8px;padding:12px;" href="https://play.google.com/store/apps/details?id=com.mttgames.lightpath" target="_blank" rel="noopener">Download Free on Google Play &rarr;</a>
-        <div class="cta-grid">
-          <a class="btn btn-shopier" href="games/light_path/">Play 60 FPS WebGL</a>
-          <a class="btn btn-shopier" href="./privacy.html">Privacy Policy</a>
-        </div>
-      </div>
-    </article>
-
-    <article class="card featured-card" id="elite-decision-architecture-playbook">
-      <div class="card-body">
-        <span class="pill-prod">SYSTEMIC MIND &bull; EXECUTIVE PLAYBOOK + TOOLKIT</span>
-        <div class="meta-tag">DIGITAL EDITION &bull; PDF + INTERACTIVE HTML5 MATRIX</div>
-        <h3>The Elite Decision Architecture Playbook</h3>
-        <p class="muted">Master the 40–70 Information Threshold, Outside View reference-class forecasting, second-order cascade mapping, and Type-1 vs. Type-2 decision matrices.</p>
-        <a class="btn btn-launch" href="https://tepebasili.gumroad.com/l/elite-decision-playbook?offer_code=MIND40" target="_blank" rel="noopener">Get Playbook on Gumroad (40% OFF: MIND40) &rarr;</a>
-        <div class="cta-grid">
-          <a class="btn btn-gumroad" href="https://tepebasili.gumroad.com/l/all-access-mega-bundle?offer_code=MIND40" target="_blank" rel="noopener">All-Access VIP (MIND40)</a>
-          <a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.mttgames.lightpath" target="_blank" rel="noopener">Google Play: Light Path</a>
-        </div>
-      </div>
-    </article>
-
-    <article class="card featured-card" id="neon-puzzle-engine-starter-asset-pack">
-      <div class="card-body">
-        <span class="pill-prod">MTT GAMES &bull; 2D/3D GAME ENGINE STARTER PACK</span>
-        <div class="meta-tag">GODOT / UNITY / WEBGL &bull; SOLVERS + GLSL SHADERS</div>
-        <h3>Neon Puzzle Engine Starter Asset Pack</h3>
-        <p class="muted">Complete 2D/3D NeonLaserSolver, IsometricFlow3DEngine, SpatialMemoryMatrixEngine, procedural 3D meshes, holographic GLSL shaders, and cyber HUD UI kit.</p>
-        <a class="btn btn-launch" href="https://tepebasili.gumroad.com/l/neon-puzzle-starter-pack?offer_code=MIND40" target="_blank" rel="noopener">Get Starter Pack on Gumroad (MIND40) &rarr;</a>
-        <div class="cta-grid">
-          <a class="btn btn-gumroad" href="https://tepebasili.gumroad.com/l/sm-vip-bundle-001?offer_code=MIND40" target="_blank" rel="noopener">VIP Blueprint (MIND40)</a>
-          <a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.mttgames.lightpath" target="_blank" rel="noopener">Google Play: Light Path</a>
-        </div>
-      </div>
-    </article>
-  </div>
-
-  <section class="pbr-bar" style="margin-top:28px;" aria-label="360 PBR Model Inspector Controls">
-    <strong style="color:var(--cyan);font-size:13.5px;">360° PBR Inspector:</strong>
-    <label><input type="checkbox" id="chk-rotate" checked/> Auto-Rotate 360°</label>
-    <label>PBR Exposure: <input type="range" id="rng-exp" min="0.5" max="2.2" step="0.05" value="1.15"/> <span id="lbl-exp">1.15</span></label>
-    <label>Shadow Intensity: <input type="range" id="rng-shd" min="0" max="2.5" step="0.1" value="1.2"/> <span id="lbl-shd">1.2</span></label>
-    <span style="margin-left:auto;font-size:12px;color:var(--muted);">Catalog JSON: <a href="catalog.json" style="color:var(--gold);">catalog.json</a> (1 Models • 0 Packs)</span>
   </section>
 
-  
-
-  <h2 class="sec-title">Interactive 360° PBR 3D Models — Auto-QA &ge; 8.0/10 (1)</h2>
+  <h2 class="sec-title" id="mtt-arcade">MTT Arcade — Light Path &amp; Mobile Releases (Android v2.0)</h2>
   <div class="grid">
-    <article class="card" data-kind="glb"><div class="viewer-wrap"><model-viewer src="models/lightpath_flagship_shrine.glb" alt="Lightpath: Solar Guardian Crystal Shrine (60 FPS PBR)" camera-controls auto-rotate rotation-per-second="28deg" shadow-intensity="1.2" exposure="1.15" tone-mapping="neutral" interaction-prompt="auto"></model-viewer><span class="badge-qa">Auto-QA 9.2/10 • 4480 Tris</span></div><div class="card-body"><div class="meta-tag">360° PBR GLB • prism_crystalline_shrine</div><h3>Lightpath: Solar Guardian Crystal Shrine (60 FPS PBR)</h3><p class="muted">glTF 2.0 Metallic-Roughness • 60 FPS Mobile/WebGL Ready • Pack $19 / ₺649</p><div class="cta-grid"><a class="btn btn-gumroad" href="https://tepebasili.gumroad.com/l/neon-puzzle-starter-pack?offer_code=MIND40" target="_blank" rel="noopener">Gumroad (40% OFF: MIND40)</a><a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.mttgames.lightpath" target="_blank" rel="noopener">Google Play (Light Path)</a></div></div></article>
+    <article class="card">
+      <div class="card-tag" style="color:#fbbf24;">LIGHT PATH &bull; OPTICAL PUZZLE</div>
+      <h3>Light Path: 3D Laser Puzzle</h3>
+      <p>Steer golden laser conduits across obsidian mirrors and crystal shrines in 50+ offline optical arenas.</p>
+      <div class="card-foot">
+        <a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.mttgames.lightpath" target="_blank" rel="noopener">Google Play</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-tag">PRISM DROP &bull; PHYSICS MERGE</div>
+      <h3>Prism Drop</h3>
+      <p>Included inside the MTT Arcade v2.0 Android release. Merge luminous crystal shards up to the Solar Core at 60 FPS.</p>
+      <div class="card-foot">
+        <a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.mttgames.lightpath" target="_blank" rel="noopener">Play in MTT Arcade</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-tag" style="color:var(--amber);">ORBIT DASH &bull; REFLEX ARCADE</div>
+      <h3>Orbit Dash</h3>
+      <p>Included inside MTT Arcade v2.0. One-tap orbital switching through photon rings and phase barriers.</p>
+      <div class="card-foot">
+        <a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.mttgames.lightpath" target="_blank" rel="noopener">Play in MTT Arcade</a>
+      </div>
+    </article>
   </div>
 
-  <h2 class="sec-title">Zero-Install Engineering Micro-SaaS Portal (3)</h2>
+  <h2 class="sec-title" id="editions">Digital Editions (40% Off with Code MIND40)</h2>
   <div class="grid">
-    <article class="card saas-card" data-kind="saas"><div class="card-body"><div class="meta-tag">INTERACTIVE MICRO-SAAS WEB TOOL</div><h3>Enterprise Cloud FinOps &amp; Margin Leakage Simulator</h3><p class="muted">Interactive Kubernetes/Serverless idle compute &amp; NAT egress cash-flow recovery calculator.</p><a class="btn btn-launch" href="https://ttepebasili.github.io/systemic-mind-store/tools/cloud-finops-simulator/" target="_blank" rel="noopener">Launch Interactive Web Tool &rarr;</a><div class="cta-grid"><a class="btn btn-gumroad" href="https://tepebasili.gumroad.com/l/sm-vip-bundle-001?offer_code=MIND40" target="_blank" rel="noopener">Gumroad (40% OFF: MIND40)</a><a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.mttgames.lightpath" target="_blank" rel="noopener">Google Play (Light Path)</a></div></div></article><article class="card saas-card" data-kind="saas"><div class="card-body"><div class="meta-tag">INTERACTIVE MICRO-SAAS WEB TOOL</div><h3>Kelly Criterion &amp; Monte Carlo Capital Sizing Engine</h3><p class="muted">25-path stochastic compounding simulator with fractional drawdown protection.</p><a class="btn btn-launch" href="https://ttepebasili.github.io/systemic-mind-store/tools/kelly-decision-matrix/" target="_blank" rel="noopener">Launch Interactive Web Tool &rarr;</a><div class="cta-grid"><a class="btn btn-gumroad" href="https://tepebasili.gumroad.com/l/elite-decision-playbook?offer_code=MIND40" target="_blank" rel="noopener">Gumroad (40% OFF: MIND40)</a><a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.mttgames.lightpath" target="_blank" rel="noopener">Google Play (Light Path)</a></div></div></article><article class="card saas-card" data-kind="saas"><div class="card-body"><div class="meta-tag">INTERACTIVE MICRO-SAAS WEB TOOL</div><h3>Multi-Language High-RPM &amp; A/B CTR Yield Forecaster</h3><p class="muted">Forecast international subtitle RPM lift (ES, PT, DE, JA, HI) and 24h A/B thumbnail ROI.</p><a class="btn btn-launch" href="https://ttepebasili.github.io/systemic-mind-store/tools/global-cpm-ab-forecaster/" target="_blank" rel="noopener">Launch Interactive Web Tool &rarr;</a><div class="cta-grid"><a class="btn btn-gumroad" href="https://tepebasili.gumroad.com/l/sm-vip-bundle-001?offer_code=MIND40" target="_blank" rel="noopener">Gumroad (40% OFF: MIND40)</a><a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.mttgames.lightpath" target="_blank" rel="noopener">Google Play (Light Path)</a></div></div></article>
+    <article class="card">
+      <div class="card-tag">PLAYBOOK + WORKFLOWS</div>
+      <h3>The Elite Decision Architecture Playbook</h3>
+      <p>Structured reference-class forecasting checklists and Type-1 vs. Type-2 decision matrices.</p>
+      <div class="card-foot">
+        <a class="btn btn-amber" href="https://tepebasili.gumroad.com/l/elite-decision-playbook?offer_code=MIND40" target="_blank" rel="noopener">Get on Gumroad (MIND40)</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-tag">GAME ENGINE ASSET KIT</div>
+      <h3>Neon Puzzle Engine Starter Pack</h3>
+      <p>Modular puzzle tile templates, shader presets, and clean starter scenes built for rapid iteration.</p>
+      <div class="card-foot">
+        <a class="btn btn-amber" href="https://tepebasili.gumroad.com/l/neon-puzzle-starter-pack?offer_code=MIND40" target="_blank" rel="noopener">Get on Gumroad (MIND40)</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-tag">COMPLETE ARCHIVE</div>
+      <h3>All-Access Studio Mega Bundle</h3>
+      <p>Every playbook, interactive template, and starter asset pack combined in one digital edition.</p>
+      <div class="card-foot">
+        <a class="btn btn-amber" href="https://tepebasili.gumroad.com/l/all-access-mega-bundle?offer_code=MIND40" target="_blank" rel="noopener">Get Bundle (MIND40)</a>
+      </div>
+    </article>
   </div>
 
   <footer class="site-footer">
-    <div>&copy; 2026 Systemic Mind &amp; MTT Games Studio</div>
-    <div style="display:flex;gap:16px;flex-wrap:wrap;">
-      <a href="./privacy.html">Privacy Policy / Gizlilik Politikası</a>
-      <a href="./app-ads.txt">app-ads.txt</a>
-      <a href="https://play.google.com/store/apps/details?id=com.mttgames.lightpath" target="_blank" rel="noopener">Google Play: Light Path (v65)</a>
-      <a href="https://tepebasili.gumroad.com/l/elite-decision-playbook?offer_code=MIND40" target="_blank" rel="noopener">Gumroad Official Store (MIND40)</a>
+    <span>MTT Studios &bull; SIGNAL: 2049 &bull; MTT Arcade (com.mttgames.lightpath)</span>
+    <div>
+      <a href="./privacy.html">Privacy Policy</a> &middot;
+      <a href="./app-ads.txt">app-ads.txt</a> &middot;
+      <a href="./ceo_paneli.html">Studio Status</a>
     </div>
   </footer>
 </div>
-<script>
-(() => {
-  const viewers = () => Array.from(document.querySelectorAll("model-viewer"));
-  const chkRot = document.getElementById("chk-rotate");
-  const rngExp = document.getElementById("rng-exp");
-  const rngShd = document.getElementById("rng-shd");
-  chkRot.addEventListener("change", () => {
-    viewers().forEach((mv) => {
-      if (chkRot.checked) mv.setAttribute("auto-rotate", "");
-      else mv.removeAttribute("auto-rotate");
-    });
-  });
-  rngExp.addEventListener("input", () => {
-    document.getElementById("lbl-exp").textContent = Number(rngExp.value).toFixed(2);
-    viewers().forEach((mv) => mv.setAttribute("exposure", rngExp.value));
-  });
-  rngShd.addEventListener("input", () => {
-    document.getElementById("lbl-shd").textContent = Number(rngShd.value).toFixed(1);
-    viewers().forEach((mv) => mv.setAttribute("shadow-intensity", rngShd.value));
-  });
-})();
-</script>
 </body>
 </html>

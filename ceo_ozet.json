@@ -1,6 +1,6 @@
 {
-  "son_guncelleme_ts": "2026-12-01 11:30 TSİ",
-  "son_guncelleme_utc": "2026-12-01T08:30:52Z",
+  "son_guncelleme_ts": "2026-12-01 20:29 TSİ",
+  "son_guncelleme_utc": "2026-12-01T17:29:35Z",
   "doviz": {
     "usd_try": 50.8373,
     "kaynak": "canli_kur"
@@ -68,8 +68,8 @@
     {
       "paket_adi": "com.mttgames.lightpath",
       "oyun_adi": "Light Path",
-      "aktif_surum": "v65",
-      "surum_kodu": 65,
+      "aktif_surum": "v66",
+      "surum_kodu": 66,
       "yayin_kanali": "production",
       "durum_rozeti": "Yayında",
       "durum_kodu": "aktif",
